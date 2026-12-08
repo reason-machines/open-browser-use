@@ -1,10 +1,10 @@
 module github.com/ifuryst/open-browser-use
 
-go 1.25.10
+go 1.26.12
 
 require (
 	github.com/spf13/cobra v1.8.1
-	golang.org/x/sys v0.41.0
+	golang.org/x/sys v0.50.0
 )
 
 require (
