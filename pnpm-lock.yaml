@@ -194,7 +194,7 @@ packages:
       nopt: 10.0.1
       proc-log: 7.0.0
       semver: 7.8.5
-      tar: 8.1.8
+      tar: 8.1.9
       tinyglobby: 0.2.17
       undici: 7.30.5
       which: 7.0.0
@@ -237,8 +237,8 @@ packages:
       - supports-color
     dev: true
 
-  /tar@8.1.8:
-    resolution: {integrity: sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==}
+  /tar@8.1.9:
+    resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
     engines: {node: '>=22'}
     dev: false
 
